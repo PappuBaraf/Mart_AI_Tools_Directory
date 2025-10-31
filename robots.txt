@@ -1,0 +1,20 @@
+Default rule for all crawlers (User-agents).
+This allows search engines like Google and Bing to crawl the entire site.
+User-agent: *
+Allow: /
+Crawl-delay: 1
+
+Block specific SEO and web-crawling bots to save resources.
+These bots are not standard search engines.
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+IMPORTANT: Replace the URL below with the actual URL of your sitemap.
+A sitemap helps search engines understand and index your website's pages.
+Sitemap: https://www.google.com/url?sa=E&source=gmail&q=https://your-website-url.com/sitemap.xml

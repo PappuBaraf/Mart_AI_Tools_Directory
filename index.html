@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Mart AI - Your Tools Gateway Directory</title>
+    <meta
+      name="title"
+      content="Mart AI - Your Tools Gateway Directory"
+    />
+    <meta
+      name="description"
+      content="Discover 100+ best free AI tools for professionals. Curated collection of AI tools for writing, design, coding, productivity & more."
+    />
+    <meta
+      name="keywords"
+      content="AI tools, artificial intelligence, free AI tools, AI writing tools, AI design tools, AI coding tools, productivity AI, machine learning tools, AI directory, professional AI tools"
+    />
+    <meta name="author" content="Pappu" />
+    <meta name="robots" content="index, follow" />
+    <meta name="language" content="English" />
+    <meta name="revisit-after" content="7 days" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="" /> <meta
+      property="og:title"
+      content="Mart AI - Your Tools Gateway Directory"
+    />
+    <meta
+      property="og:description"
+      content="Discover 100+ best free AI tools for professionals. Curated collection of AI tools for writing, design, coding, productivity & more."
+    />
+    <meta
+      property="og:image"
+      content=""
+    /> <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Mart AI - Professional AI Tools Directory"
+    />
+    <meta property="og:site_name" content="Mart AI" />
+    <meta property="og:locale" content="en_US" />
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta
+      property="twitter:url"
+      content=""
+    /> <meta
+      property="twitter:title"
+      content="Mart AI - Professional AI Tools Directory"
+    />
+    <meta
+      property="twitter:description"
+      content="Discover 100+ best free AI tools for professionals. Curated collection of AI tools for writing, design, coding, productivity & more."
+    />
+    <meta
+      property="twitter:image"
+      content=""
+    /> <meta
+      property="twitter:image:alt"
+      content="Mart AI - Professional AI Tools Directory"
+    />
+
+    <meta name="theme-color" content="#3b82f6" />
+    <meta name="msapplication-TileColor" content="#3b82f6" />
+    <meta name="application-name" content="Mart AI" />
+    <meta name="apple-mobile-web-app-title" content="Mart AI" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="mobile-web-app-capable" content="yes" />
+
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+    <link rel="manifest" href="/manifest.json" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Mart AI",
+        "description": "Professional AI Tools Directory with 100+ free AI tools for writing, design, coding, and productivity",
+        "url": "",
+        "author": {
+          "@type": "Person",
+          "name": "Pappu"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Mart AI",
+          "logo": {
+            "@type": "ImageObject",
+            "url": ""
+          }
+        },
+        "mainEntity": {
+          "@type": "ItemList",
+          "name": "AI Tools Collection",
+          "description": "Curated list of professional AI tools",
+          "numberOfItems": "100+"
+        }
+      }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                50: "#f0f9ff",
+                500: "#3b82f6",
+                600: "#2563eb",
+                700: "#1d4ed8",
+                900: "#1e3a8a",
+              },
+              accent: {
+                500: "#8b5cf6",
+                600: "#7c3aed",
+              },
+            },
+            fontFamily: {
+              sans: ["Inter", "system-ui", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="preload" href="links.json" as="fetch" crossorigin="anonymous" />
+    <link rel="preload" href="slider.json" as="fetch" crossorigin="anonymous" />
+    
+    <link rel="dns-prefetch" href="//fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="//fonts.gstatic.com" />
+    <link rel="dns-prefetch" href="//cdnjs.cloudflare.com" />
+    <link rel="dns-prefetch" href="//www.googletagmanager.com" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-JFKHKKYC5B"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-JFKHKKYC5B");
+    </script>
+
+    <style>
+      /* CSS Custom Properties for Light/Dark Mode */
+      :root {
+        /* Light mode colors (default) */
+        --bg-primary: #f9fafb;
+        --bg-secondary: #ffffff;
+        --bg-tertiary: #f3f4f6;
+        --text-primary: #111827;
+        --text-secondary: #374151;
+        --text-tertiary: #6b7280;
+        --border-color: #e5e7eb;
+        --card-bg: #ffffff;
+        --card-border: #e5e7eb;
+        --card-shadow: rgba(0, 0, 0, 0.1);
+        --nav-bg: #ffffff;
+        --nav-shadow: rgba(0, 0, 0, 0.1);
+        --button-bg: #1f2937;
+        --button-text: #ffffff;
+        --button-hover: #111827;
+      }
+
+      [data-theme="dark"] {
+        /* Dark mode colors */
+        --bg-primary: #0f172a;
+        --bg-secondary: #1e293b;
+        --bg-tertiary: #334155;
+        --text-primary: #f8fafc;
+        --text-secondary: #e2e8f0;
+        --text-tertiary: #cbd5e1;
+        --border-color: #475569;
+        --card-bg: #1e293b;
+        --card-border: #475569;
+        --card-shadow: rgba(0, 0, 0, 0.3);
+        --nav-bg: #1e293b;
+        --nav-shadow: rgba(0, 0, 0, 0.3);
+        --button-bg: #3b82f6;
+        --button-text: #ffffff;
+        --button-hover: #2563eb;
+      }
+
+      .gradient-bg {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      }
+      .glass-effect {
+        backdrop-filter: blur(16px);
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+      .card-hover {
+        transition: all 0.3s ease;
+      }
+      .card-hover:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+          0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      }
+     
+      /* Theme Toggle Styling */
+      .toggle-switch {
+        position: relative;
+        width: 50px;
+        height: 25px;
+        --light: #d8dbe0;
+        --dark: #28292c;
+        --link: rgb(27, 129, 112);
+        --link-hover: rgb(24, 94, 82);
+      }
+
+      .switch-label {
+        position: absolute;
+        width: 100%;
+        height: 25px;
+        background-color: var(--dark);
+        border-radius: 12.5px;
+        cursor: pointer;
+        border: 2px solid var(--dark);
+      }
+
+      .checkbox {
+        position: absolute;
+        display: none;
+      }
+
+      .slider {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        border-radius: 12.5px;
+        -webkit-transition: 0.3s;
+        transition: 0.3s;
+      }
+
+      .checkbox:checked ~ .slider {
+        background-color: var(--light);
+      }
+
+      .slider::before {
+        content: "";
+        position: absolute;
+        top: 3px;
+        left: 3px;
+        width: 17px;
+        height: 17px;
+        border-radius: 50%;
+        -webkit-box-shadow: inset 8px -2px 0px 0px var(--light);
+        box-shadow: inset 8px -2px 0px 0px var(--light);
+        background-color: var(--dark);
+        -webkit-transition: 0.3s;
+        transition: 0.3s;
+      }
+
+      .checkbox:checked ~ .slider::before {
+        -webkit-transform: translateX(25px);
+        -ms-transform: translateX(25px);
+        transform: translateX(25px);
+        background-color: var(--dark);
+        -webkit-box-shadow: none;
+        box-shadow: none;
+      }
+
+      @media (max-width: 640px) {
+        /* Mobile theme toggle adjustments */
+        .toggle-switch {
+          width: 40px;
+          height: 20px;
+        }
+
+        .switch-label {
+          height: 20px;
+          border-radius: 10px;
+        }
+
+        .slider::before {
+          width: 14px;
+          height: 14px;
+          top: 2px;
+          left: 2px;
+        }
+
+        .checkbox:checked ~ .slider::before {
+          transform: translateX(20px);
+        }
+
+        /* Simple Mobile Menu Styles */
+        #mobile-menu {
+          transition: all 0.3s ease;
+        }
+        
+        #mobile-menu a:hover, #mobile-menu button:hover {
+          background-color: var(--bg-tertiary) !important;
+          color: #3b82f6 !important;
+        }
+
+        /* Form element focus states for dark mode */
+        input:focus, select:focus {
+          background-color: var(--card-bg) !important;
+          color: var(--text-primary) !important;
+          border-color: #3b82f6 !important;
+        }
+
+        /* Placeholder text for dark mode */
+        input::placeholder {
+          color: var(--text-tertiary);
+        }
+
+        /* Select dropdown options for dark mode */
+        select option {
+          background-color: var(--card-bg);
+          color: var(--text-primary);
+        }
+      }
+
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      
+      /* Mobile Menu Icon Animation */
+      #menu-icon {
+        transition: transform 0.3s ease;
+      }
+      
+      #menu-icon.rotate {
+        transform: rotate(90deg);
+      }
+      
+      /* Back to Top Button */
+      #backToTopBtn {
+        position: fixed;
+        bottom: 24px;
+        right: 24px;
+        width: 56px;
+        height: 56px;
+        background: var(--card-bg);
+        color: #3b82f6;
+        border: 2px solid var(--border-color);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 18px;
+        cursor: pointer;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(30px) scale(0.8);
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: 0 8px 25px var(--card-shadow);
+        backdrop-filter: blur(10px);
+        z-index: 1000;
+      }
+      
+      #backToTopBtn i {
+        text-shadow: 0 2px 4px rgba(59, 130, 246, 0.3);
+      }
+      
+      #backToTopBtn.show {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0) scale(1);
+      }
+      
+      #backToTopBtn:hover {
+        background: var(--bg-tertiary);
+        border-color: #3b82f6;
+        color: #2563eb;
+        transform: translateY(-4px) scale(1.05);
+        box-shadow: 0 12px 35px rgba(59, 130, 246, 0.2);
+      }
+      
+      #backToTopBtn:hover i {
+        text-shadow: 0 3px 6px rgba(59, 130, 246, 0.5);
+      }
+      
+      #backToTopBtn:active {
+        transform: translateY(-2px) scale(0.95);
+      }
+      
+      @media (max-width: 640px) {
+        #backToTopBtn {
+          bottom: 20px;
+          right: 20px;
+          width: 48px;
+          height: 48px;
+          font-size: 16px;
+        }
+      }
+    </style>
+    
+    <script>
+      (function() {
+        try {
+          var stored = localStorage.getItem('theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = stored === 'light' || stored === 'dark' ? stored : (prefersDark ? 'dark' : 'light');
+          var root = document.documentElement;
+          if (theme === 'dark') {
+            root.setAttribute('data-theme', 'dark');
+          } else {
+            root.removeAttribute('data-theme');
+          }
+        } catch (e) {
+          // Safe no-op on errors
+        }
+      })();
+    </script>
+  </head>
+  <body class="font-sans" style="background-color: var(--bg-primary); color: var(--text-primary); transition: background-color 0.3s ease, color 0.3s ease;">
+    <nav class="shadow-lg sticky top-0 z-50" style="background-color: var(--nav-bg); box-shadow: 0 1px 3px 0 var(--nav-shadow);">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16">
+          <div class="flex items-center space-x-3">
+            <div
+              class="w-10 h-10 bg-gradient-to-r from-blue-500 to-purple-600 rounded-lg flex items-center justify-center"
+            >
+              <i class="fas fa-robot text-white text-lg"></i>
+            </div>
+            <div>
+              <h1 class="text-xl font-bold" style="color: var(--text-primary);">Mart AI</h1>
+              <p class="text-xs" style="color: var(--text-tertiary);">Professional Directory</p>
+            </div>
+          </div>
+
+          <div class="hidden lg:flex items-center space-x-8">
+            <a href="#home" class="font-medium transition-colors hover:text-blue-600" style="color: var(--text-secondary);">Home</a>
+            <a href="#tools" class="font-medium transition-colors hover:text-blue-600" style="color: var(--text-secondary);">Tools</a>
+            <a href="#categories" class="font-medium transition-colors hover:text-blue-600" style="color: var(--text-secondary);">Categories</a>
+            <a href="#about" class="font-medium transition-colors hover:text-blue-600" style="color: var(--text-secondary);">About</a>
+            <button id="favorites-btn" class="font-medium transition-colors hover:text-blue-600" style="color: var(--text-secondary);">
+              <i class="fas fa-heart mr-1"></i>Favorites
+            </button>
+            <button id="login-btn" class="bg-blue-600 text-white px-4 py-2 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
+              Login
+            </button>
+          </div>
+
+          <div class="flex items-center space-x-4">
+            <div class="toggle-switch">
+              <label class="switch-label">
+                <input type="checkbox" class="checkbox" id="theme-toggle" />
+                <span class="slider"></span>
+              </label>
+            </div>
+            <button
+              class="lg:hidden p-2 z-[1051]"
+              onclick="toggleMobileMenu()"
+              id="mobile-menu-btn"
+              aria-label="Toggle mobile menu"
+            >
+              <i class="fas fa-bars text-lg" style="color: var(--text-secondary)" id="menu-icon"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden lg:hidden pb-4 border-t absolute left-0 w-full z-[1050]" style="background-color: var(--nav-bg); border-color: var(--border-color); top: 64px;">
+        <div class="px-4 py-4 space-y-3">
+          <a href="#home" class="block py-3 px-4 rounded-lg font-medium transition-colors" style="color: var(--text-secondary);" onclick="toggleMobileMenu()"><i class="fas fa-home mr-3"></i>Home</a>
+          <a href="#tools" class="block py-3 px-4 rounded-lg font-medium transition-colors" style="color: var(--text-secondary);" onclick="toggleMobileMenu()"><i class="fas fa-tools mr-3"></i>Tools</a>
+          <a href="#categories" class="block py-3 px-4 rounded-lg font-medium transition-colors" style="color: var(--text-secondary);" onclick="toggleMobileMenu()"><i class="fas fa-th-large mr-3"></i>Categories</a>
+          <a href="#about" class="block py-3 px-4 rounded-lg font-medium transition-colors" style="color: var(--text-secondary);" onclick="toggleMobileMenu()"><i class="fas fa-info-circle mr-3"></i>About</a>
+          <button id="mobile-favorites-btn" class="w-full text-left py-3 px-4 rounded-lg font-medium transition-colors" style="color: var(--text-secondary);">
+            <i class="fas fa-heart mr-3"></i>Favorites
+          </button>
+          <button id="mobile-login-btn" class="w-full text-left py-3 px-4 rounded-lg font-medium transition-colors" style="color: var(--text-secondary);">
+            <i class="fas fa-sign-in-alt mr-3"></i>Login
+          </button>
+        </div>
+      </div>
+    </nav>
+
+     <section id="home" class="relative h-[60vh] text-white overflow-hidden flex items-center justify-center">
+      <div id="slider-container" class="w-full h-full absolute inset-0">
+        <img src="martaihome.jpeg" alt="AI tools and technology cityscape" class="w-full h-full object-cover absolute inset-0">
+      </div>
+    </section>
+
+
+    <section class="gradient-bg text-white py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div class="max-w-4xl mx-auto">
+          <h1 class="text-4xl md:text-6xl font-bold mb-6">
+            Discover the Best
+            <span class="bg-gradient-to-r from-yellow-400 to-orange-500 bg-clip-text text-transparent">
+              AI Tools
+            </span>
+          </h1>
+          <p class="text-xl md:text-2xl mb-8 text-blue-100">
+            A curated collection of professional AI tools for developers,
+            designers, and creators.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a
+              href="#tools"
+              class="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-50 transition-colors"
+            >
+              Explore Tools
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="categories" class="py-16" style="background-color: var(--bg-secondary);">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-bold mb-4" style="color: var(--text-primary);">
+            Browse by Category
+          </h2>
+          <p class="max-w-2xl mx-auto" style="color: var(--text-secondary);">
+            Find the perfect AI tools for your specific needs. Filter by
+            category to discover tools tailored to your workflow.
+          </p>
+        </div>
+
+        <div class="max-w-3xl mx-auto">
+          <div class="flex flex-col md:flex-row gap-4 items-stretch">
+            <div class="flex-1">
+              <label for="tool-search" class="sr-only">Search AI tools</label>
+              <input
+                id="tool-search"
+                type="text"
+                placeholder="Search AI tools (title or description)..."
+                class="w-full px-4 py-3 rounded-lg border-2 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 shadow-sm transition-colors"
+                style="background-color: var(--card-bg); color: var(--text-primary); border-color: var(--border-color);"
+              />
+            </div>
+            <div class="w-full md:w-72">
+              <label for="category-select" class="sr-only"
+                >Filter by category</label
+              >
+              <select
+                id="category-select"
+                class="w-full px-4 py-3 rounded-lg border-2 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 shadow-sm transition-colors"
+                style="background-color: var(--card-bg); color: var(--text-primary); border-color: var(--border-color);"
+              >
+                <option value="all">Loading categories...</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tools" class="py-16" style="background-color: var(--bg-primary);">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <main id="main-content">
+          </main>
+      </div>
+    </section>
+
+    <section id="about" class="py-16" style="background-color: var(--bg-secondary);">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-bold mb-4" style="color: var(--text-primary);">About This Project</h2>
+        </div>
+
+        <div class="max-w-4xl mx-auto">
+          <div class="rounded-2xl shadow-lg p-8" style="background-color: var(--card-bg);">
+            <div class="text-center mb-6">
+              <h3 class="text-2xl font-bold mb-2" style="color: var(--text-primary);">Created by</h3>
+            </div>
+            <div class="flex flex-col items-center space-y-6">
+              <div class="w-32 h-32 rounded-full bg-gradient-to-br from-blue-400 to-purple-500 flex items-center justify-center">
+                <i class="fas fa-user-graduate text-white text-5xl"></i>
+              </div>
+              <div class="text-center">
+                <h4 class="text-xl font-bold mb-2" style="color: var(--text-primary);">
+                   Project by Mart AI Team Members
+                </h4>
+                <p class="mb-2 font-semibold text-blue-500">
+                  FINOLEX ACADEMY OF MANAGEMENT AND TECHNOLOGY, RATNAGIRI
+                </p>
+                <p class="mb-6" style="color: var(--text-secondary);">
+                  Student of CSE (AI & ML) DEPARTMENT. Passionate about AI and building useful tools for the future.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="col-span-1 md:col-span-2">
+            <div class="flex items-center space-x-3 mb-4">
+              <div
+                class="w-10 h-10 bg-gradient-to-r from-blue-500 to-purple-600 rounded-lg flex items-center justify-center"
+              >
+                <i class="fas fa-robot text-white text-lg"></i>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold">Mart AI</h3>
+                <p class="text-gray-400 text-sm">Professional Directory</p>
+              </div>
+            </div>
+            <p class="text-gray-400 mb-4">
+              Discover and explore the most comprehensive collection of AI tools for professionals.
+            </p>
+          </div>
+
+          <div>
+            <h4 class="font-semibold mb-4">Quick Links</h4>
+            <ul class="space-y-2 text-gray-400">
+              <li>
+                <a href="#home" class="hover:text-white transition-colors">Home</a>
+              </li>
+              <li>
+                <a href="#tools" class="hover:text-white transition-colors"
+                  >Browse Tools</a
+                >
+              </li>
+              <li>
+                <a href="#categories" class="hover:text-white transition-colors"
+                  >Categories</a
+                >
+              </li>
+              <li>
+                <a href="#about" class="hover:text-white transition-colors"
+                  >About</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border-t border-gray-800 mt-8 pt-8">
+          <div class="text-center text-gray-400">
+            <p>
+              &copy; 2025 Mart AI. Project by Mart AI Team Members .
+            </p>
+             <p>Finolex Academy of Management and Technology, Ratnagiri.</p>
+          </div>
+        </div>
+      </div>
+      <button id="backToTopBtn" aria-label="Back to Top">
+        <i class="fas fa-chevron-up"></i>
+      </button>
+
+    </footer>
+
+    <div id="auth-modal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-[2000] hidden">
+      <div class="rounded-lg shadow-xl w-full max-w-md p-8 relative" style="background-color: var(--card-bg);">
+        <button id="close-modal-btn" class="absolute top-4 right-4 text-2xl" style="color: var(--text-tertiary);">&times;</button>
+        <div id="auth-content">
+          </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

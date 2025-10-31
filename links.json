@@ -1,0 +1,1232 @@
+{
+  "categories": [
+    {
+      "name": "AI Writing & Content",
+      "icon": "✍️",
+      "links": [
+        {
+          "id": 101,
+          "title": "ChatGPT",
+          "url": "https://chat.openai.com",
+          "description": "Free AI chat with daily limits",
+          "isFree": true
+        },
+        {
+          "id": 102,
+          "title": "Claude",
+          "url": "https://claude.ai",
+          "description": "Free AI assistant with generous limits",
+          "isFree": true
+        },
+        {
+          "id": 103,
+          "title": "Grammarly",
+          "url": "https://grammarly.com",
+          "description": "Free writing assistant & grammar checker",
+          "isFree": true
+        },
+        {
+          "id": 104,
+          "title": "Notion AI",
+          "url": "https://notion.so/product/ai",
+          "description": "AI-powered workspace with free trial",
+          "isFree": false
+        },
+        {
+          "id": 105,
+          "title": "QuillBot",
+          "url": "https://quillbot.com/",
+          "description": "Free paraphrasing, grammar checking, summarizer",
+          "isFree": true
+        },
+        {
+          "id": 106,
+          "title": "Scribbr Citation Generator",
+          "url": "https://scribbr.com/citation/generator/",
+          "description": "Free APA/MLA/Chicago/Harvard citations",
+          "isFree": true
+        },
+        {
+          "id": 107,
+          "title": "Hemingway App",
+          "url": "https://hemingwayapp.com/",
+          "description": "Writing clarity checker",
+          "isFree": true
+        },
+        {
+          "id": 108,
+          "title": "Elicit",
+          "url": "https://elicit.com/",
+          "description": "AI-powered research assistant",
+          "isFree": true
+        },
+        {
+          "id": 109,
+          "title": "Copy.ai",
+          "url": "https://www.copy.ai/tools",
+          "description": "Free AI Writing Generators",
+          "isFree": true
+        },
+        {
+          "id": 110,
+          "title": "Askify",
+          "url": "https://askify.video/",
+          "description": "AI-powered Q&A and knowledge base assistant",
+          "isFree": true
+        },
+        {
+          "id": 111,
+          "title": "Rytr",
+          "url": "https://rytr.me/",
+          "description": "AI-powered writing assistant for blogs, emails & ads.",
+          "isFree": true
+        },
+        {
+          "id": 112,
+          "title": "Monica",
+          "url": "https://monica.im/",
+          "description": "All-in-one AI assistant. Personalized, fast and free.",
+          "isFree": true
+        },
+        {
+          "id": 113,
+          "title": "Jasper",
+          "url": "https://www.jasper.ai/",
+          "description": "A powerful AI content platform for creating marketing copy, blog posts, and social media content.",
+          "isFree": false
+        },
+        {
+          "id": 114,
+          "title": "DeepL Write",
+          "url": "https://www.deepl.com/write",
+          "description": "An AI writing assistant that improves text by fixing grammar and punctuation errors, and suggesting alternative phrasing for tone and style.",
+          "isFree": true
+        },
+        {
+          "id": 115,
+          "title": "Wordtune",
+          "url": "https://www.wordtune.com/",
+          "description": "An AI-powered writing companion that helps rephrase sentences, adjust tone, and shorten or expand text.",
+          "isFree": true
+        },
+        {
+          "id": 116,
+          "title": "Simplified AI Writer",
+          "url": "https://simplified.com/ai-writer",
+          "description": "Free AI writer for blogs, social media, emails, and marketing copy",
+          "isFree": true
+        },
+        {
+          "id": 117,
+          "title": "Gemini",
+          "url": "https://gemini.google.com/",
+          "description": "A powerful, multimodal AI model by Google.",
+          "isFree": true
+        },
+        {
+          "id": 118,
+          "title": "Poe",
+          "url": "https://poe.com/",
+          "description": "An AI platform to chat with a variety of bots like ChatGPT, Claude, and more.",
+          "isFree": true
+        },
+        {
+          "id": 119,
+          "title": "Promptly AI",
+          "url": "https://chromewebstore.google.com/detail/promptly-ai/jjfoaldlbbcfgkhbfmadjjelphbgmngg?hl=en",
+          "description": "Promptly AI is a Chrome extension that helps you improve, manage, and reuse your prompts across AI chat interfaces (ChatGPT, Claude, Perplexity, etc.)",
+          "isFree": true
+        },
+        {
+          "id": 120,
+          "title": "Originality AI",
+          "url": "https://originality.ai/",
+          "description": "Originality.ai is a content quality tool that detects AI-generated text, checks plagiarism, and performs fact checking to ensure credible, original writing.",
+          "isFree": false
+        },
+        {
+          "id": 121,
+          "title": "AISEO",
+          "url": "https://aiseo.ai/",
+          "description": "An AI-powered writing assistant for generating SEO-optimized content, including articles, blog posts, and marketing copy.",
+          "isFree": false
+        }
+      ]
+    },
+    {
+      "name": "CSE AI & ML Study Resources",
+      "icon": "🤖",
+      "links": [
+        {
+          "id": 201,
+          "title": "Python Programming",
+          "url": "https://www.w3schools.com/python/",
+          "description": "Comprehensive Python tutorials for beginners and advanced learners.",
+          "isFree": true
+        },
+        {
+          "id": 202,
+          "title": "Data Structures & Algorithms",
+          "url": "https://visualgo.net/en",
+          "description": "Interactive visualizations of algorithms and data structures for better understanding.",
+          "isFree": true
+        },
+        {
+          "id": 203,
+          "title": "Database Management Systems (DBMS)",
+          "url": "https://www.geeksforgeeks.org/dbms/",
+          "description": "Complete DBMS notes, queries, and interview questions with examples.",
+          "isFree": true
+        },
+        {
+          "id": 204,
+          "title": "Operating System",
+          "url": "https://www.studytonight.com/operating-system/",
+          "description": "Well-structured OS concepts with diagrams, notes, and quizzes.",
+          "isFree": true
+        },
+        {
+          "id": 205,
+          "title": "Artificial Intelligence",
+          "url": "https://www.geeksforgeeks.org/artificial-intelligence-an-introduction/",
+          "description": "AI fundamentals, search algorithms, and intelligent systems.",
+          "isFree": true
+        },
+        {
+          "id": 206,
+          "title": "Machine Learning",
+          "url": "https://scikit-learn.org/stable/",
+          "description": "Official documentation and tutorials for implementing ML algorithms in Python.",
+          "isFree": true
+        },
+        {
+          "id": 207,
+          "title": "Deep Learning",
+          "url": "https://www.tensorflow.org/",
+          "description": "Google’s TensorFlow library for neural networks and deep learning models.",
+          "isFree": true
+        },
+        {
+          "id": 208,
+          "title": "Data Science & Statistics",
+          "url": "https://www.kaggle.com/learn",
+          "description": "Free practical data science and machine learning courses with hands-on notebooks.",
+          "isFree": true
+        },
+        {
+          "id": 209,
+          "title": "Natural Language Processing (NLP)",
+          "url": "https://huggingface.co/learn/nlp-course",
+          "description": "Hugging Face NLP course covering tokenization, transformers, and model training.",
+          "isFree": true
+        },
+        {
+          "id": 210,
+          "title": "Computer Networks",
+          "url": "https://www.geeksforgeeks.org/computer-networks/computer-network-tutorials/",
+          "description": "Easy-to-understand CN concepts and networking models with diagrams.",
+          "isFree": true
+        },
+        {
+          "id": 211,
+          "title": "Cloud Computing",
+          "url": "https://www.ibm.com/cloud/learn/cloud-computing",
+          "description": "IBM Cloud guide explaining key cloud concepts and architectures.",
+          "isFree": true
+        },
+        {
+          "id": 212,
+          "title": "Data Warehouse & Data Mining",
+          "url": "https://www.tutorialspoint.com/dwh/index.htm",
+          "description": "Tutorials and examples on data warehousing, OLAP, and mining techniques.",
+          "isFree": true
+        },
+        {
+          "id": 213,
+          "title": "AI & ML Tools",
+          "url": "https://www.futuretools.io/",
+          "description": "Discover trending AI tools for learning, coding, and creative projects.",
+          "isFree": true
+        },
+        {
+          "id": 214,
+          "title": "Coding Practice",
+          "url": "https://leetcode.com/",
+          "description": "Improve your coding skills through DSA and algorithm challenges.",
+          "isFree": true
+        },
+        {
+          "id": 215,
+          "title": "Git & GitHub",
+          "url": "https://www.github.com/",
+          "description": "Host projects, collaborate with others, and manage code repositories.",
+          "isFree": true
+        },
+        {
+          "id": 216,
+          "title": "AI Papers & Research",
+          "url": "https://arxiv.org/",
+          "description": "Access latest AI and ML research papers freely from arXiv.",
+          "isFree": true
+        },
+        {
+          "id": 217,
+          "title": "YouTube Study Playlists",
+          "url": "https://www.youtube.com/@codebasics",
+          "description": "Codebasics channel for AI, ML, Python, and data science tutorials.",
+          "isFree": true
+        }
+      ]
+    },
+    {
+      "name": "AI Design & Images",
+      "icon": "🎨",
+      "links": [
+        {
+          "id": 301,
+          "title": "Canva AI",
+          "url": "https://canva.com",
+          "description": "Free design tool with AI features",
+          "isFree": true
+        },
+        {
+          "id": 302,
+          "title": "DALL-E 2",
+          "url": "https://openai.com/dall-e-2",
+          "description": "AI image generator with free credits",
+          "isFree": true
+        },
+        {
+          "id": 303,
+          "title": "Midjourney",
+          "url": "https://midjourney.com",
+          "description": "AI art generator with free trial",
+          "isFree": false
+        },
+        {
+          "id": 304,
+          "title": "Remove.bg",
+          "url": "https://remove.bg",
+          "description": "Free AI background remover",
+          "isFree": true
+        },
+        {
+          "id": 305,
+          "title": "Banani.co",
+          "url": "https://banani.co",
+          "description": "Design stunning UIs and Turn ideas into UI prototypes with AI",
+          "isFree": true
+        },
+        {
+          "id": 306,
+          "title": "KREA AI",
+          "url": "https://krea.ai/",
+          "description": "AI-powered avatar maker and design inspiration",
+          "isFree": true
+        },
+        {
+          "id": 307,
+          "title": "StockImg AI",
+          "url": "https://stockimg.ai/",
+          "description": "Free stock-style image generator with free trial",
+          "isFree": false
+        },
+        {
+          "id": 308,
+          "title": "Stable Diffusion",
+          "url": "https://stablediffusionweb.com/",
+          "description": "Web-based Stable Diffusion interface for photorealistic text-to-image generation",
+          "isFree": true
+        },
+        {
+          "id": 309,
+          "title": "Nanobanana.ai",
+          "url": "https://nanobanana.ai/",
+          "description": "Transform any image with simple text prompts",
+          "isFree": true
+        },
+        {
+          "id": 310,
+          "title": "Pixlr",
+          "url": "https://pixlr.com/",
+          "description": "Edit photos, generate images, and design freely with Pixlr’s powerful AI tools.",
+          "isFree": true
+        },
+        {
+          "id": 311,
+          "title": "Stitch",
+          "url": "https://stitch.withgoogle.com",
+          "description": "AI-powered UI/UX design tool for creating intuitive interfaces",
+          "isFree": true
+        },
+        {
+          "id": 312,
+          "title": "Adobe Firefly",
+          "url": "https://www.adobe.com/sensei/generative-ai/firefly.html",
+          "description": "Adobe's family of creative generative AI models, integrated into Photoshop, Illustrator, and other apps for image generation and editing.",
+          "isFree": true
+        },
+        {
+          "id": 313,
+          "title": "Magnific AI",
+          "url": "https://magnific.ai/",
+          "description": "An advanced AI image upscaler and enhancer that can add details and increase resolution significantly.",
+          "isFree": false
+        },
+        {
+          "id": 314,
+          "title": "Looka",
+          "url": "https://looka.com/",
+          "description": "AI-powered platform for designing logos and building a brand identity.",
+          "isFree": false
+        }
+      ]
+    },
+    {
+      "name": "AI Presentations",
+      "icon": "📊",
+      "links": [
+        {
+          "id": 401,
+          "title": "Gamma",
+          "url": "https://gamma.app",
+          "description": "AI-powered presentation maker",
+          "isFree": true
+        },
+        {
+          "id": 402,
+          "title": "Beautiful.ai",
+          "url": "https://beautiful.ai",
+          "description": "Smart presentation design with free plan",
+          "isFree": true
+        },
+        {
+          "id": 403,
+          "title": "Tome",
+          "url": "https://tome.app",
+          "description": "AI storytelling & presentation tool",
+          "isFree": true
+        },
+        {
+          "id": 404,
+          "title": "Slidesgo AI",
+          "url": "https://slidesgo.com",
+          "description": "Free AI presentation templates",
+          "isFree": true
+        },
+        {
+          "id": 405,
+          "title": "Napkin",
+          "url": "https://napkin.ai",
+          "description": "AI-powered visual storytelling and presentation tool",
+          "isFree": true
+        },
+        {
+          "id": 406,
+          "title": "GPTforSlides",
+          "url": "https://www.gptforslides.app/",
+          "description": "AI-powered tool that converts topics or text into professional Google Slides presentations",
+          "isFree": true
+        },
+        {
+          "id": 407,
+          "title": "Zoho Show Zia AI",
+          "url": "https://www.zoho.com/show/",
+          "description": "AI-integrated presentaton builder",
+          "isFree": true
+        }
+      ]
+    },
+    {
+      "name": "AI Coding & Development",
+      "icon": "💻",
+      "links": [
+        {
+          "id": 501,
+          "title": "GitHub Copilot",
+          "url": "https://github.com/features/copilot",
+          "description": "AI code assistant with free trial",
+          "isFree": false
+        },
+        {
+          "id": 502,
+          "title": "Qwen AI",
+          "url": "https://chat.qwen.ai/",
+          "description": "Free AI Assistant ",
+          "isFree": true
+        },
+        {
+          "id": 503,
+          "title": "Replit AI",
+          "url": "https://replit.com",
+          "description": "Free AI coding assistant",
+          "isFree": true
+        },
+        {
+          "id": 504,
+          "title": "CodePen AI",
+          "url": "https://codepen.io",
+          "description": "Online code editor with AI features",
+          "isFree": true
+        },
+        {
+          "id": 505,
+          "title": "Tabnine",
+          "url": "https://tabnine.com",
+          "description": "AI code completion with free tier",
+          "isFree": true
+        },
+        {
+          "id": 506,
+          "title": "Amazon Q Developer",
+          "url": "https://aws.amazon.com/q/developer/",
+          "description": "Generative AI-powered assistant for software development",
+          "isFree": true
+        },
+        {
+          "id": 507,
+          "title": "Bolt.new",
+          "url": "https://bolt.new/",
+          "description": "Create stunning apps & websites by chatting with AI.",
+          "isFree": true
+        },
+        {
+          "id": 508,
+          "title": "Blackbox",
+          "url": "https://blackbox.ai/",
+          "description": "Free code search & snippet extraction.",
+          "isFree": true
+        },
+        {
+          "id": 509,
+          "title": "Deepseek",
+          "url": "https://www.deepseek.com/en",
+          "description": "Free AI for code generation.",
+          "isFree": true
+        },
+        {
+          "id": 510,
+          "title": "CodiumAI",
+          "url": "https://codium.ai/",
+          "description": "AI-powered code review and test generation",
+          "isFree": true
+        },
+        {
+          "id": 511,
+          "title": "V0 by Vercel",
+          "url": "https://v0.dev/",
+          "description": "Build full-stack apps with AI assistance",
+          "isFree": true
+        },
+        {
+          "id": 512,
+          "title": "Firebase Studio",
+          "url": "https://firebase.studio/",
+          "description": "AI-powered full-stack development environment for building and managing apps",
+          "isFree": true
+        },
+        {
+          "id": 513,
+          "title": "Kiro",
+          "url": "https://kiro.dev/",
+          "description": "AI IDE for prototype-to-production, spec-driven development",
+          "isFree": true
+        },
+        {
+          "id": 514,
+          "title": "Lovable",
+          "url": "https://lovable.dev/",
+          "description": "Build apps and websites by chatting with AI",
+          "isFree": true
+        },
+        {
+          "id": 515,
+          "title": "CodeRabbit",
+          "url": "https://coderabbit.ai/",
+          "description": "AI code reviews and suggestions directly in your editor",
+          "isFree": true
+        },
+        {
+          "id": 516,
+          "title": "Trae",
+          "url": "https://www.trae.ai/",
+          "description": "AI engineer that helps build software solutions independently",
+          "isFree": true
+        },
+        {
+          "id": 517,
+          "title": "Chef by Convex",
+          "url": "https://chef.convex.dev/",
+          "description": "Generate real-time full-stack apps with backend support",
+          "isFree": true
+        },
+        {
+          "id": 518,
+          "title": "Cursor AI IDE",
+          "url": "https://cursor.sh",
+          "description": "AI-first code editor with free features for real-time coding assistance",
+          "isFree": true
+        },
+        {
+          "id": 519,
+          "title": "Aider",
+          "url": "https://aider.chat/",
+          "description": "AI pair programming in your terminal",
+          "isFree": true
+        },
+        {
+          "id": 520,
+          "title": "Sourcegraph Cody",
+          "url": "https://sourcegraph.com/cody",
+          "description": "An AI coding assistant that understands your entire codebase to help write, fix, and explain code.",
+          "isFree": true
+        }
+      ]
+    },
+    {
+      "name": "AI Video & Audio",
+      "icon": "🎬",
+      "links": [
+        {
+          "id": 601,
+          "title": "Loom AI",
+          "url": "https://loom.com",
+          "description": "Screen recording with AI summaries",
+          "isFree": true
+        },
+        {
+          "id": 602,
+          "title": "Descript",
+          "url": "https://descript.com",
+          "description": "AI video editing with free plan",
+          "isFree": true
+        },
+        {
+          "id": 603,
+          "title": "ElevenLabs",
+          "url": "https://elevenlabs.io",
+          "description": "AI voice generator with free credits",
+          "isFree": true
+        },
+        {
+          "id": 604,
+          "title": "Runway ML",
+          "url": "https://runwayml.com",
+          "description": "AI video tools with free trial",
+          "isFree": false
+        },
+        {
+          "id": 605,
+          "title": "Veed",
+          "url": "https://veed.io/",
+          "description": "AI-powered video creation for teams",
+          "isFree": true
+        },
+        {
+          "id": 606,
+          "title": "Pika",
+          "url": "https://pika.art/",
+          "description": "AI-powered idea-to-video platform with free credits",
+          "isFree": true
+        },
+        {
+          "id": 607,
+          "title": "Leonardo AI",
+          "url": "https://leonardo.ai/",
+          "description": "AI art and image generation platform",
+          "isFree": true
+        },
+        {
+          "id": 608,
+          "title": "Vmaker AI",
+          "url": "https://www.vmaker.com/",
+          "description": "Generate videos from text, voice, or docs and edit with AI",
+          "isFree": true
+        },
+        {
+          "id": 609,
+          "title": "Flow",
+          "url": "https://labs.google/flow",
+          "description": "AI platform for editing and producing video content",
+          "isFree": true
+        },
+        {
+          "id": 610,
+          "title": "Kapwing",
+          "url": "https://www.kapwing.com/",
+          "description": "AI-powered free video editor for creators",
+          "isFree": true
+        },
+        {
+          "id": 611,
+          "title": "Suno",
+          "url": "https://suno.ai/",
+          "description": "AI model that generates complete songs—lyrics, instrumentals, and vocals—from a simple text prompt.",
+          "isFree": true
+        },
+        {
+          "id": 612,
+          "title": "HeyGen",
+          "url": "https://www.heygen.com/",
+          "description": "AI video platform for creating professional videos with generative avatars and voices.",
+          "isFree": false
+        },
+        {
+          "id": 613,
+          "title": "Adobe Podcast",
+          "url": "https://podcast.adobe.com/enhance",
+          "description": "A free web-based tool that uses AI to remove noise and echo from voice recordings, making them sound studio-quality.",
+          "isFree": true
+        },
+        {
+          "id": 614,
+          "title": "Synthesia",
+          "url": "https://www.synthesia.io/",
+          "description": "An AI video generation platform that creates videos with realistic AI avatars and voiceovers in minutes.",
+          "isFree": false
+        },
+        {
+          "id": 615,
+          "title": "15.ai",
+          "url": "https://15.dev/",
+          "description": "Generate character speech (TTS)",
+          "isFree": true
+        },
+        {
+          "id": 616,
+          "title": "Murf",
+          "url": "https://murf.ai/",
+          "description": "Realistic AI voice & TTS tool",
+          "isFree": true
+        }
+      ]
+    },
+    {
+      "name": "AI Productivity",
+      "icon": "⚡",
+      "links": [
+        {
+          "id": 701,
+          "title": "Otter.ai",
+          "url": "https://otter.ai",
+          "description": "Free AI meeting transcription",
+          "isFree": true
+        },
+        {
+          "id": 702,
+          "title": "Calendly AI",
+          "url": "https://calendly.com",
+          "description": "Smart scheduling with free plan",
+          "isFree": true
+        },
+        {
+          "id": 703,
+          "title": "Zapier AI",
+          "url": "https://zapier.com",
+          "description": "Workflow automation with free tier",
+          "isFree": true
+        },
+        {
+          "id": 704,
+          "title": "Perplexity AI",
+          "url": "https://perplexity.ai",
+          "description": "Free AI search & research assistant",
+          "isFree": true
+        },
+        {
+          "id": 705,
+          "title": "NotebookLM",
+          "url": "https://notebooklm.google.com",
+          "description": "Google's AI research & note-taking tool",
+          "isFree": true
+        },
+        {
+          "id": 706,
+          "title": "Julius AI",
+          "url": "https://julius.ai/chat",
+          "description": "AI data analysis and visualization tool",
+          "isFree": true
+        },
+        {
+          "id": 707,
+          "title": "Genspark AI",
+          "url": "https://genspark.ai",
+          "description": "AI-powered search and research assistant",
+          "isFree": true
+        },
+        {
+          "id": 708,
+          "title": "Taskade",
+          "url": "https://taskade.com/",
+          "description": "AI to-do lists, outlines, and workflows",
+          "isFree": true
+        },
+        {
+          "id": 709,
+          "title": "Tango",
+          "url": "https://tango.us/",
+          "description": "Create step-by-step guides and automate workflows with AI",
+          "isFree": true
+        },
+        {
+          "id": 710,
+          "title": "Iorad",
+          "url": "https://www.iorad.com/",
+          "description": "Interactive tutorials and workflow documentation made easy",
+          "isFree": true
+        },
+        {
+          "id": 711,
+          "title": "Snipo",
+          "url": "https://snipo.io/",
+          "description": "Productivity enhancement for Notion with snippets and AI suggestions",
+          "isFree": true
+        },
+        {
+          "id": 712,
+          "title": "Grok",
+          "url": "https://grok.x.ai/",
+          "description": "AI assistant for research, summarization, and productivity enhancement",
+          "isFree": false
+        },
+        {
+          "id": 713,
+          "title": "Leiga AI SMART Tools",
+          "url": "https://www.leiga.com/free-tools",
+          "description": "100% free AI tools for tasks like SMART goals, to-do lists, and prompts",
+          "isFree": true
+        },
+        {
+          "id": 714,
+          "title": "ChatPDF",
+          "url": "https://www.chatpdf.com/",
+          "description": "Chat with and summarize PDFs instantly.",
+          "isFree": true
+        },
+        {
+          "id": 715,
+          "title": "Fireflies.ai",
+          "url": "https://fireflies.ai/",
+          "description": "An AI meeting assistant that joins your calls to record, transcribe, summarize, and analyze voice conversations.",
+          "isFree": true
+        },
+        {
+          "id": 716,
+          "title": "Motion",
+          "url": "https://www.usemotion.com/",
+          "description": "An AI-powered calendar and project manager that automatically plans your day and schedules tasks.",
+          "isFree": false
+        },
+        {
+          "id": 717,
+          "title": "Scribe",
+          "url": "https://scribehow.com/",
+          "description": "An AI tool that automatically creates step-by-step guides and tutorials for any process, simply by recording your screen.",
+          "isFree": true
+        },
+        {
+          "id": 718,
+          "title": "Wobo AI",
+          "url": "https://www.wobo.ai/",
+          "description": "Wobo AI helps you land your dream job with AI-powered job search, ATS-friendly resumes, and smart cover letters.",
+          "isFree": true
+        },
+        {
+          "id": 719,
+          "title": "Pi (Inflection AI)",
+          "url": "https://pi.ai",
+          "description": "Empathetic AI assistant that offers calm, reflective conversations to support mindfulness and productivity.",
+          "isFree": true
+        }
+      ]
+    },
+    {
+      "name": "AI Entertainment",
+      "icon": "😂",
+      "links": [
+        {
+          "id": 801,
+          "title": "Super Meme",
+          "url": "https://supermeme.ai/",
+          "description": "Quickly create memes using AI-generated content.",
+          "isFree": true
+        },
+        {
+          "id": 802,
+          "title": "Character.AI",
+          "url": "https://character.ai/",
+          "description": "Chat with AI-powered characters, from historical figures to fictional personalities.",
+          "isFree": true
+        },
+        {
+          "id": 803,
+          "title": "AI Dungeon",
+          "url": "https://aidungeon.com/",
+          "description": "An AI-generated text-based adventure game with endless storylines.",
+          "isFree": true
+        },
+        {
+          "id": 804,
+          "title": "Suno AI",
+          "url": "https://suno.com/",
+          "description": "Create full songs with vocals and instruments from a simple text prompt.",
+          "isFree": true
+        },
+        {
+          "id": 805,
+          "title": "Udio",
+          "url": "https://www.udio.com/",
+          "description": "An AI music generation tool for creating high-quality songs in various genres.",
+          "isFree": true
+        },
+        {
+          "id": 806,
+          "title": "Opus Clip",
+          "url": "https://www.opus.pro/",
+          "description": "Turns long YouTube videos into short, viral clips for platforms like TikTok and Instagram.",
+          "isFree": true
+        },
+        {
+          "id": 807,
+          "title": "Eightify",
+          "url": "https://eightify.app/",
+          "description": "Summarizes YouTube videos instantly, providing key points and time-stamped breakdowns.",
+          "isFree": true
+        },
+        {
+          "id": 808,
+          "title": "RunwayML",
+          "url": "https://runwayml.com/",
+          "description": "A suite of AI magic tools for next-level video and image creation.",
+          "isFree": false
+        },
+        {
+          "id": 809,
+          "title": "Pika Labs",
+          "url": "https://pika.art/",
+          "description": "Generate and edit videos from text and images with this creative AI tool.",
+          "isFree": true
+        },
+        {
+          "id": 810,
+          "title": "Luma AI Dream Machine",
+          "url": "https://lumalabs.ai/dream-machine",
+          "description": "A high-quality AI model for creating realistic and surreal videos from text.",
+          "isFree": true
+        },
+        {
+          "id": 811,
+          "title": "Artbreeder",
+          "url": "https://www.artbreeder.com/",
+          "description": "Mix images and 'genes' to create unique AI-generated characters and art.",
+          "isFree": true
+        },
+        {
+          "id": 812,
+          "title": "Midjourney",
+          "url": "https://www.midjourney.com/",
+          "description": "A powerful AI image generator known for its artistic and coherent results.",
+          "isFree": false
+        },
+        {
+          "id": 813,
+          "title": "ElevenLabs",
+          "url": "https://elevenlabs.io/",
+          "description": "Generate realistic AI voices and voice clones for creative projects and entertainment.",
+          "isFree": true
+        },
+        {
+          "id": 814,
+          "title": "Vizard",
+          "url": "https://vizard.ai/",
+          "description": "AI video editor that automatically creates social media clips from long-form content.",
+          "isFree": true
+        },
+        {
+          "id": 815,
+          "title": "Talkie",
+          "url": "https://talkie-ai.com/",
+          "description": "Create and interact with AI companions for roleplay and conversation.",
+          "isFree": true
+        }
+      ]
+    },
+    {
+      "name": "AI Model Prototyping",
+      "icon": "🧪",
+      "links": [
+        {
+          "id": 901,
+          "title": "Google AI Studio",
+          "url": "https://aistudio.google.com",
+          "description": "Web-based IDE for prototyping with Gemini AI models.",
+          "isFree": true
+        },
+        {
+          "id": 902,
+          "title": "Lyzr.ai",
+          "url": "https://www.lyzr.ai/",
+          "description": "Build and deploy AI agents to automate workflows with a free plan.",
+          "isFree": true
+        },
+        {
+          "id": 903,
+          "title": "Hugging Face Spaces",
+          "url": "https://huggingface.co/spaces",
+          "description": "Host and share open-source AI model demos and apps.",
+          "isFree": true
+        },
+        {
+          "id": 904,
+          "title": "OpenAI Playground",
+          "url": "https://platform.openai.com/playground",
+          "description": "Experiment with OpenAI's models like GPT-4 directly in your browser.",
+          "isFree": true
+        },
+        {
+          "id": 905,
+          "title": "Replicate",
+          "url": "https://replicate.com/",
+          "description": "Run and fine-tune open-source models with a cloud API.",
+          "isFree": true
+        },
+        {
+          "id": 906,
+          "title": "Vercel AI Playground",
+          "url": "https://sdk.vercel.ai/playground",
+          "description": "Compare and test leading AI models side-by-side.",
+          "isFree": true
+        },
+        {
+          "id": 907,
+          "title": "Google Colab",
+          "url": "https://colab.research.google.com/",
+          "description": "Free Jupyter notebook environment with GPU/TPU access.",
+          "isFree": true
+        },
+        {
+          "id": 908,
+          "title": "Kaggle Notebooks",
+          "url": "https://www.kaggle.com/code",
+          "description": "Cloud computational environment for data science and ML prototyping.",
+          "isFree": true
+        },
+        {
+          "id": 909,
+          "title": "Weights & Biases",
+          "url": "https://wandb.ai/",
+          "description": "MLOps platform to track experiments, version data, and manage models.",
+          "isFree": true
+        },
+        {
+          "id": 910,
+          "title": "Gradio",
+          "url": "https://www.gradio.app/",
+          "description": "Create and share interactive demos for your ML models in Python.",
+          "isFree": true
+        },
+        {
+          "id": 911,
+          "title": "Streamlit",
+          "url": "https://streamlit.io/",
+          "description": "Build and share custom web apps for machine learning and data science.",
+          "isFree": true
+        },
+        {
+          "id": 912,
+          "title": "LangChain",
+          "url": "https://www.langchain.com/",
+          "description": "Framework for developing context-aware, reasoning applications with LLMs.",
+          "isFree": true
+        },
+        {
+          "id": 913,
+          "title": "LlamaIndex",
+          "url": "https://www.llamaindex.ai/",
+          "description": "A data framework to connect custom data sources to LLMs.",
+          "isFree": true
+        },
+        {
+          "id": 914,
+          "title": "Amazon SageMaker Studio",
+          "url": "https://aws.amazon.com/sagemaker/studio/",
+          "description": "An IDE for the complete machine learning development lifecycle.",
+          "isFree": false
+        },
+        {
+          "id": 915,
+          "title": "Azure Machine Learning Studio",
+          "url": "https://studio.azureml.net/",
+          "description": "Web portal for data scientists in Azure Machine Learning.",
+          "isFree": false
+        }
+      ]
+    },
+    {
+      "name": "AI Game & Strategy",
+      "icon": "🎮",
+      "links": [
+        {
+          "id": 1001,
+          "title": "AI Dungeon",
+          "url": "https://aidungeon.com/",
+          "description": "Play a text-based adventure game where the AI generates endless worlds and scenarios.",
+          "isFree": true
+        },
+        {
+          "id": 1002,
+          "title": "Character.AI",
+          "url": "https://character.ai/",
+          "description": "Create and role-play with AI characters in immersive, user-created scenarios.",
+          "isFree": true
+        },
+        {
+          "id": 1003,
+          "title": "Quick, Draw!",
+          "url": "https://quickdraw.withgoogle.com/",
+          "description": "A fun drawing game where you draw an object and an AI tries to guess what it is.",
+          "isFree": true
+        },
+        {
+          "id": 1004,
+          "title": "Akinator",
+          "url": "https://en.akinator.com/",
+          "description": "The web genie who can guess any character, real or fictional, by asking you questions.",
+          "isFree": true
+        },
+        {
+          "id": 1005,
+          "title": "Chess.com (vs Computer)",
+          "url": "https://www.chess.com/play/computer",
+          "description": "Play chess online against a range of AI opponents with different skill levels.",
+          "isFree": true
+        },
+        {
+          "id": 1006,
+          "title": "Semantris",
+          "url": "https://research.google.com/semantris/",
+          "description": "A word association game powered by AI. Type words connected to the prompts to clear blocks.",
+          "isFree": true
+        },
+        {
+          "id": 1007,
+          "title": "Generative TTRPG",
+          "url": "https://www.generativettrpg.com/",
+          "description": "An AI Dungeon Master for creating and playing tabletop role-playing games.",
+          "isFree": true
+        },
+        {
+          "id": 1008,
+          "title": "G3D — AI 3D Game Creator",
+          "url": "https://g3d.app/",
+          "description": "Describe a game with a text prompt and play the 3D version generated by AI.",
+          "isFree": true
+        },
+        {
+          "id": 1009,
+          "title": "The Infinite Deck",
+          "url": "https://theinfinitedeck.com/",
+          "description": "A single-player card game where all cards, art, and abilities are generated by AI.",
+          "isFree": true
+        },
+        {
+          "id": 1010,
+          "title": "Boximons",
+          "url": "https://boximons.com/",
+          "description": "Explore a world of AI-generated monsters, then battle and collect them.",
+          "isFree": true
+        },
+        {
+          "id": 1011,
+          "title": "Guess the Prompt",
+          "url": "https://huggingface.co/spaces/huggingface-concepts/guess-the-prompt",
+          "description": "A game where you see an AI-generated image and try to guess the text prompt that created it.",
+          "isFree": true
+        },
+        {
+          "id": 1012,
+          "title": "The Infinite Story",
+          "url": "https://www.infinitestory.com/",
+          "description": "Collaborate with an AI to write a story one sentence at a time, with no end.",
+          "isFree": true
+        },
+        {
+          "id": 1013,
+          "title": "Hidden Door",
+          "url": "https://hiddendoor.co/",
+          "description": "A social roleplaying experience where you can play in any world you can imagine, powered by AI.",
+          "isFree": true
+        },
+        {
+          "id": 1014,
+          "title": "Gomoku (Papergames.io)",
+          "url": "https://papergames.io/en/gomoku",
+          "description": "Play the classic strategy game Gomoku (Five in a Row) against an AI opponent.",
+          "isFree": true
+        },
+        {
+          "id": 1015,
+          "title": "Codeword by Google Labs",
+          "url": "https://labs.google/codeword",
+          "description": "A fun word puzzle game where you have to guess the codeword using AI-generated clues.",
+          "isFree": true
+        }
+      ]
+    },
+    {
+      "name": "AI Local Models",
+      "icon": "🖥️",
+      "links": [
+        {
+          "id": 1101,
+          "title": "GPT4All",
+          "url": "https://gpt4all.io/",
+          "description": "Run open-source LLMs locally on your computer",
+          "isFree": true
+        },
+        {
+          "id": 1102,
+          "title": "Ollama",
+          "url": "https://ollama.ai/",
+          "description": "Simple way to run and manage LLMs locally",
+          "isFree": true
+        },
+        {
+          "id": 1103,
+          "title": "LM Studio",
+          "url": "https://lmstudio.ai/",
+          "description": "Desktop app to run and chat with local models",
+          "isFree": true
+        },
+        {
+          "id": 1104,
+          "title": "Llama.cpp",
+          "url": "https://github.com/ggerganov/llama.cpp",
+          "description": "Local inference of LLaMA models on CPU/GPU",
+          "isFree": true
+        },
+        {
+          "id": 1105,
+          "title": "AnythingLLM",
+          "url": "https://anythingllm.com/",
+          "description": "Toolkit to run and connect many local LLMs",
+          "isFree": true
+        },
+        {
+          "id": 1106,
+          "title": "Jan",
+          "url": "https://jan.ai/",
+          "description": "Open-source local ChatGPT alternative",
+          "isFree": true
+        },
+        {
+          "id": 1107,
+          "title": "DeepSeek",
+          "url": "https://deepseek.com/",
+          "description": "Open-source DeepSeek models for local/edge AI",
+          "isFree": true
+        }
+      ]
+    }
+  ]
+}
