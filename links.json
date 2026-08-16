@@ -580,6 +580,13 @@
           "url": "https://sourcegraph.com/cody",
           "description": "An AI coding assistant that understands your entire codebase to help write, fix, and explain code.",
           "isFree": true
+        },
+        {
+          "id": 521,
+          "title": "Agent QA",
+          "url": "https://github.com/vostride/agent-qa",
+          "description": "Source-available app QA harness for natural-language web/mobile tests; free package with separately billed model, browser, or device providers",
+          "isFree": true
         }
       ]
     },
