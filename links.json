@@ -587,6 +587,7 @@
       "name": "AI Video & Audio",
       "icon": "🎬",
       "links": [
+        {"id":617,"title":"LobbyClip","url":"https://www.lobbyclip.com/","description":"Turn two photos of friends, couples or pets into 1-15 second AI duo videos. Paid per clip or prepaid packs; free layout preview is not AI generation.","isFree":false},
         {
           "id": 601,
           "title": "Loom AI",
