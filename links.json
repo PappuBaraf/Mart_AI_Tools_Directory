@@ -837,6 +837,13 @@
           "url": "https://pi.ai",
           "description": "Empathetic AI assistant that offers calm, reflective conversations to support mindfulness and productivity.",
           "isFree": true
+        },
+        {
+          "id": 720,
+          "title": "Altworthy MCP",
+          "url": "https://altworthy.com/agents",
+          "description": "Find alternatives to Big Tech apps and compare owners, prices and licenses with dated sources.",
+          "isFree": true
         }
       ]
     },
